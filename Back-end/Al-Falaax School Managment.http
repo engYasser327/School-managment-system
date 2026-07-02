@@ -1,0 +1,6 @@
+@Al_Falaax_School_Managment_HostAddress = http://localhost:5062
+
+GET {{Al_Falaax_School_Managment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

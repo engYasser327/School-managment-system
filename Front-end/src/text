@@ -1,0 +1,6 @@
+//const isEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+//const isNumber = (v) => /^\d+$/.test(v);
+//const isText = (v) => v.trim().length > 0;
+ onRequestClose={clearForm}
+
+ 
